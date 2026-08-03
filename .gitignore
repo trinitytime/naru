@@ -81,6 +81,9 @@ typings/
 .env
 .env.test
 
+# core config file (config.example.json을 복사해서 사용)
+apps/core/config.json
+
 # parcel-bundler cache (https://parceljs.org/)
 .cache
 

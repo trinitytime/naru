@@ -1,0 +1,17 @@
+{
+  "name": "naru-core",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "watch": "bun run --hot src/index.ts",
+    "start": "bun run src/index.ts"
+  },
+  "devDependencies": {},
+  "peerDependencies": {},
+  "dependencies": {
+    "@kubernetes/client-node": "^1.4.0",
+    "hono": "^4.12.32",
+    "naru-types": "workspace:*"
+  }
+}

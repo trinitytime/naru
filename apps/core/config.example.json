@@ -1,0 +1,16 @@
+{
+  "port": 3000,
+  "k8s": {
+    "apiServer": "",
+    "serviceAccountToken": "",
+    "caCertData": "",
+    "insecureSkipTlsVerify": false,
+    "kubeconfig": "",
+    "context": "kind-naru",
+    "namespace": "default"
+  },
+  "worker": {
+    "minCount": 1,
+    "maxCount": 5
+  }
+}

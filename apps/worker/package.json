@@ -1,0 +1,15 @@
+{
+  "name": "naru-worker",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts"
+  },
+  "devDependencies": {},
+  "peerDependencies": {},
+  "dependencies": {
+    "naru-types": "workspace:*"
+  }
+}
